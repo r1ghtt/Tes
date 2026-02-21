@@ -499,7 +499,11 @@ MITRE_VULNERABILITY_PATTERNS = {
     "T1590.005": {
         "pattern": r"/api-docs|/swagger|/openapi",
         "vulnerability_name": "API Documentation Access"
-    }
+    },
+    "T0009": {
+        "pattern": r"/GponForm/diag_Form|/diag_Form\?",
+        "vulnerability_name": "Dasan GPON Exploit Attempt"
+    },
 }
 
 # MITRE Severity Levels
